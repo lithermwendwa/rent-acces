@@ -89,9 +89,13 @@ body {
         }
 
         .locations {
-            max-width: 900px;
+            max-width: 1200px;
             margin: 30px auto;
             padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
         }
 
         .location-card {
@@ -100,11 +104,19 @@ body {
             border-radius: 8px;
             margin-bottom: 15px;
             box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 300px;
+            box box-sizing: border-box;
         }
 
         .location-card h3 {
             margin: 0;
             color: #AD1E72;
+        }
+        .rental-img{
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
         }
 
         
